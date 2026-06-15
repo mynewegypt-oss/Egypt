@@ -1,0 +1,64 @@
+
+body {
+    background-color: #f5f5dc; 
+    font-family: "Trebuchet MS", sans-serif;
+    color: #556b2f; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.round-box {
+    background-color: #ffffff; 
+    border-radius: 20px;
+    padding: 25px;
+    margin: 15px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+}
+
+
+.olive-text {
+    color: #6b8e23; 
+}
+
+.blue-text {
+    color: #a2c4c9;
+}
+
+
+.video-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #a2c4c9;
+    color: white;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.video-link:hover {
+    background-color: #6b8e23;
+}
+
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th {
+    background-color: #fdf5e6;
+    color: #6b8e23;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #eee;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 15px;
+}
